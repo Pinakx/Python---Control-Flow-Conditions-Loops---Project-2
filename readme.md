@@ -1,0 +1,5 @@
+Assignment 2: Python - Control Flow (Contitions & Loops)
+Task 1: Discount Rule (if / elif / else)
+Task 2: Process Multiple Order (for loop)
+Task 3: User Menu (while loop + break/continue)
+Task 5: Loop control with Conditions (break & continue) (TASK 4 WAS MISSING)
